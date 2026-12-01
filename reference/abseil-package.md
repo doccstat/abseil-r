@@ -1,25 +1,22 @@
-# abseil: 'C++' Header Files and Compiled Library from 'Abseil'
+# abseil
 
 Wraps the 'Abseil' 'C++' library for use by R packages. Original files
 are from \<https://github.com/abseil/abseil-cpp\>. Patches are located
 at \<https://github.com/doccstat/abseil-r/tree/main/local/patches\>.
 
-## See also
+## Examples
 
-Useful links:
+``` r
+# \donttest{
+Rcpp::cppFunction(r"{
+  #include "absl/strings/str_join.h"
+  std::string joinString() {
+    std::vector<std::string> v = {"foo","bar","baz"};
+    return absl::StrJoin(v, "-");
+  }
+}", depends = "abseil")
 
-- <https://abseil.xingchi.li>
-
-- <https://github.com/doccstat/abseil-r>
-
-- Report bugs at <https://github.com/doccstat/abseil-r/issues>
-
-## Author
-
-**Maintainer**: Xingchi Li <anthony.li@stat.tamu.edu>
-([ORCID](https://orcid.org/0009-0006-2493-0853)) \[contributor,
-copyright holder\]
-
-Authors:
-
-- Abseil Team \[copyright holder\]
+joinString()
+#> [1] "foo-bar-baz"
+# }
+```

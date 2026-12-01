@@ -4,17 +4,16 @@
 <meta charset="UTF-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-<title>C++ Header Files and Compiled Library from Abseil • abseil</title>
+<title>C++ Header Files from Abseil • abseil</title>
 <script src="deps/jquery-3.6.0/jquery-3.6.0.min.js"></script><meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <link href="deps/bootstrap-5.3.8/bootstrap.min.css" rel="stylesheet">
 <script src="deps/bootstrap-5.3.8/bootstrap.bundle.min.js"></script><link href="deps/Source_Sans_Pro-0.5.0/font.css" rel="stylesheet">
 <link href="deps/Source_Code_Pro-0.5.0/font.css" rel="stylesheet">
 <link href="deps/font-awesome-6.5.2/css/all.min.css" rel="stylesheet">
 <link href="deps/font-awesome-6.5.2/css/v4-shims.min.css" rel="stylesheet">
-<script src="deps/headroom-0.11.0/headroom.min.js"></script><script src="deps/headroom-0.11.0/jQuery.headroom.min.js"></script><script src="deps/bootstrap-toc-1.0.1/bootstrap-toc.min.js"></script><script src="deps/clipboard.js-2.0.11/clipboard.min.js"></script><script src="deps/search-1.0.0/autocomplete.jquery.min.js"></script><script src="deps/search-1.0.0/fuse.min.js"></script><script src="deps/search-1.0.0/mark.min.js"></script><!-- pkgdown --><script src="pkgdown.js"></script><meta property="og:title" content="C++ Header Files and Compiled Library from Abseil">
-<meta name="description" content="Wraps the Abseil C++ library for use by R packages. Provides both header files and a compiled static library (libabsl.a) so that downstream packages can link non-header-only Abseil components without recompiling the library themselves. Original files are from &lt;https://github.com/abseil/abseil-cpp&gt;. Patches are located at &lt;https://github.com/doccstat/abseil-r/tree/main/local/patches&gt;.">
-<meta property="og:description" content="Wraps the Abseil C++ library for use by R packages. Provides both header files and a compiled static library (libabsl.a) so that downstream packages can link non-header-only Abseil components without recompiling the library themselves. Original files are from &lt;https://github.com/abseil/abseil-cpp&gt;. Patches are located at &lt;https://github.com/doccstat/abseil-r/tree/main/local/patches&gt;.">
-<meta property="og:image" content="https://abseil.xingchi.li/logo.svg">
+<script src="deps/headroom-0.11.0/headroom.min.js"></script><script src="deps/headroom-0.11.0/jQuery.headroom.min.js"></script><script src="deps/bootstrap-toc-1.0.1/bootstrap-toc.min.js"></script><script src="deps/clipboard.js-2.0.11/clipboard.min.js"></script><script src="deps/search-1.0.0/autocomplete.jquery.min.js"></script><script src="deps/search-1.0.0/fuse.min.js"></script><script src="deps/search-1.0.0/mark.min.js"></script><!-- pkgdown --><script src="pkgdown.js"></script><meta property="og:title" content="C++ Header Files from Abseil">
+<meta name="description" content="Wraps the Abseil C++ library for use by R packages. Original files are from &lt;https://github.com/abseil/abseil-cpp&gt;. Patches are located at &lt;https://github.com/doccstat/abseil-r/tree/main/local/patches&gt;.">
+<meta property="og:description" content="Wraps the Abseil C++ library for use by R packages. Original files are from &lt;https://github.com/abseil/abseil-cpp&gt;. Patches are located at &lt;https://github.com/doccstat/abseil-r/tree/main/local/patches&gt;.">
 </head>
 <body>
     <a href="#main" class="visually-hidden-focusable">Skip to contents</a>
@@ -24,7 +23,7 @@
 
     <a class="navbar-brand me-2" href="index.html">abseil</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">2026.5.26.0</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">2023.8.2.1</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -48,11 +47,8 @@
 </nav><div class="container template-home">
 <div class="row">
   <main id="main" class="col-md-9"><div class="section level1">
-<div class="page-header">
-<img src="logo.svg" class="logo" alt=""><h1 id="abseil-abseil-headers-for-r-">abseil: Abseil Headers for R 
-<a class="anchor" aria-label="anchor" href="#abseil-abseil-headers-for-r-"></a>
-</h1>
-</div>
+<div class="page-header"><h1 id="abseil-abseil-headers-for-r">abseil: Abseil Headers for R<a class="anchor" aria-label="anchor" href="#abseil-abseil-headers-for-r"></a>
+</h1></div>
 <p><a href="https://cran.r-project.org/package=abseil" class="external-link"><img src="https://www.r-pkg.org/badges/version-last-release/abseil" alt="CRAN status"></a> <a href="https://cran.r-project.org/package=abseil" class="external-link"><img src="https://cranlogs.r-pkg.org/badges/grand-total/abseil" alt="Downloads"></a> <a href="https://github.com/doccstat/abseil-r/actions" class="external-link"><img src="https://github.com/doccstat/abseil-r/workflows/R-CMD-check/badge.svg" alt="R-CMD-check"></a> <a href="https://github.com/doccstat/abseil-r" class="external-link"><img src="https://img.shields.io/github/last-commit/doccstat/abseil-r" alt="Last Commit"></a> <a href="https://doccstat.r-universe.dev" class="external-link"><img src="https://doccstat.r-universe.dev/badges/abseil" alt="r-universe"></a></p>
 <div class="section level2">
 <h2 id="synopsis">Synopsis<a class="anchor" aria-label="anchor" href="#synopsis"></a>
