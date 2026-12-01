@@ -2,5 +2,5 @@
 
 ## All functions
 
-- [`abseil`](https://abseil.xingchi.li/reference/abseil-package.md) :
-  abseil
+- [`abseil_lib()`](https://abseil.xingchi.li/reference/abseil_lib.md) :
+  Path to the abseil static library
